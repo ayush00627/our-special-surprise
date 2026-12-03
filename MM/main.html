@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special ❤️</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop autoplay>
+        <source src="studiokolomna-romantic-ukulele-632659.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <!-- PAGE 1 -->
+    <section class="container" id="page1">
+
+        <img
+            src="https://i.pinimg.com/736x/06/0a/0f/060a0f1f0486c7a36f1b5b452fbacab8.jpg"
+            alt="Cute cat"
+            class="cat-image"
+        >
+
+        <h1>I Have Something Special To Tell You...</h1>
+
+        <p class="subtitle">
+            But first, let me ask you something... ❤️
+        </p>
+
+        <h2>Do you trust me? 💖</h2>
+
+        <div class="buttons">
+            <button class="yes-btn" onclick="sayYes()">
+                Yes 💚
+            </button>
+
+            <button class="no-btn" id="noBtn">
+                No 🙈
+            </button>
+        </div>
+
+        <p id="result"></p>
+
+    </section>
+
+
+    <!-- PAGE 2 -->
+     <section class="container hidden" id="page2">
+
+    <img
+        src="Smug Ginger Tabby Kitten Sticker.png"
+        alt="Cute smiling cat"
+        class="yay-image"
+        width="100"
+        height="100"
+        style="width: 100px !important;
+           height: 100px !important;
+           max-width: 100px !important;
+           object-fit: contain;
+           display: block;
+           margin: 0 auto 15px;"
+    >
+
+    <h1>❤️ Yay! ❤️</h1>
+
+    <p class="subtitle">
+        I knew you'd say yes 🥰
+    </p>
+
+    <p class="message">
+        But that's not what I really wanted to ask... ❤️
+    </p>
+
+    <button class="continue-btn" onclick="showPage3()">
+        Continue ➜
+    </button>
+
+</section>
+
+
+
+
+    <!-- PAGE 3 -->
+    <section class="container hidden" id="page3">
+
+        <h1>One More Thing... ❤️</h1>
+
+        <div class="message-box">
+
+            <p>
+                You know, when I think about how long we have known each other,
+                I realise how many memories, conversations, laughs, and little
+                moments we have shared. It feels crazy how time has passed and
+                how someone can slowly become such an important part of your life.
+
+                We've come a long way, and through all these moments, there is
+                something I've been wanting to tell you. Maybe I've been waiting
+                for the right moment, the right words, and the right time.
+
+                And honestly, I think that time is now. So, before I go any further,
+                there's something I really want to ask you...
+            </p>
+
+        </div>
+
+        <h2 class="ask-question">
+            Can I ask you something? 🥺
+        </h2>
+
+        <div class="choice-buttons">
+
+            <button class="yes-go" onclick="sayGoAhead()">
+                YES, go ahead 💗
+            </button>
+
+            <button class="think-btn" onclick="showThinkPopup()">
+                Let me think 🤔
+            </button>
+
+        </div>
+
+
+        <!-- POPUP -->
+        <div class="popup-overlay hidden" id="thinkPopup">
+
+            <div class="popup-box">
+
+                <h2>Just say yes! ❤️</h2>
+
+                <p>
+                    Come on, you know you want to know what I'm about to ask.
+                    Deep down, I think you're just as curious as I am.
+                    So don't keep me waiting forever! 🥹💗
+                </p>
+
+                <button onclick="closeThinkPopup()">
+                    Okay, tell me! ❤️
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- PAGE 4: OUR MEMORIES -->
+
+<section class="container hidden" id="page4">
+
+    <h1 class="memory-heading">
+        How My Life Has Been Since You Came Into It ❤️
+    </h1>
+
+    <p class="subtitle">
+        Every picture holds a little piece of happiness... 🥹
+    </p>
+
+    <!-- SLIDESHOW -->
+
+    <div class="slideshow">
+
+        <button class="slide-arrow" onclick="changeSlide(-1)">
+            ❮
+        </button>
+
+        <div class="slide-frame">
+            <img
+    id="memoryImage"
+    src="./images/photo1.jpg"
+    alt="Our memories"
+    onerror="this.alt='Photo not found - check image path';"
+>
+        </div>
+
+        <button class="slide-arrow" onclick="changeSlide(1)">
+            ❯
+        </button>
+
+    </div>
+
+    <p class="slide-counter" id="slideCounter">
+        1 / 5
+    </p>
+
+    <p class="swipe-hint">
+        ← Swipe to see our memories →
+    </p>
+
+    <div class="memory-dots" id="memoryDots"></div>
+
+    <div class="important-part">
+
+        <h2>Now the most important part... ❤️</h2>
+
+        <button class="see-message-btn"
+                onclick="showMyMessage()">
+            ♥ See My Message ♥
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 5: MY MESSAGE -->
+
+
+<section class="container hidden" id="page5">
+    <img
+    src="https://i.pinimg.com/1200x/f6/61/63/f66163816cf6e381115dc6d261f87641.jpg"
+    alt="A special picture"
+    class="proposal-image"
+    width="220"
+    height="220"
+    style="width: 220px; height: 220px; object-fit: cover;"
+>
+    <h1 class="final-heading">Will You Be My Girlfriend? ❤️</h1>
+
+    <p class="final-paragraph">
+        Ever since you came into my life, so many little things have started
+        feeling special. Your smile makes my day better, talking to you is
+        something I always look forward to, and even the smallest moments
+        with you become memories I want to keep forever. I don't know what
+        the future holds, but I know that I want to make more beautiful
+        memories with you. I want to be there for you, support you, make you
+        smile, listen to you, and remind you how special you are. You have
+        become someone incredibly important to me, and I'm genuinely
+        grateful that you came into my life. So, here's my little question
+        with a very big feeling behind it...
+        Will you be mine? 💗
+    </p>
+
+    <div class="final-buttons">
+        <button onclick="acceptLove()">Yes ❤️</button>
+        <button onclick="acceptLove()">Absolutely Yes 💖</button>
+    </div>
+
+    <div id="finalAnswer" class="hidden">
+        <h2>YAYYYYY! ❤️🥹</h2>
+        <p>You just made me the happiest person ever! Here's to us and all the beautiful memories waiting for us. 💗</p>
+    </div>
+
+</section>
+
+<!-- PAGE 6: THANK YOU -->
+
+<section class="container hidden" id="page6">
+
+    <h1>YOU MADE ME THE HAPPIEST! ❤️</h1>
+
+    <h2>Thank You for Saying Yes! 🥹</h2>
+
+    <p class="thankyou-message">
+        I honestly don't know where to begin, because words could never
+        fully explain how happy you have made me. Thank you for accepting
+        my proposal and giving us this beautiful chance to create something
+        special together.
+
+        I want you to know how much you mean to me. Ever since you came into
+        my life, so many little things have started feeling more beautiful.
+        Your smile, your presence, our conversations, and all the little
+        moments we share mean more to me than you can imagine.
+
+        I promise to appreciate you, respect you, listen to you, support you,
+        and make sure you always feel valued. I don't expect everything to
+        be perfect, because what matters to me is that we keep understanding
+        each other and making beautiful memories together.
+
+        I love you so much, and I'm genuinely grateful that I get to call
+        you mine. Here's to our little story, countless smiles, silly
+        conversations, unforgettable memories, and many more beautiful
+        moments together.
+
+        Thank you for choosing us. ❤️
+    </p>
+
+    <h2>Here's to us! 🥂❤️</h2>
+
+</section>
+
+
+
+
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+</html>
